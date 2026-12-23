@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>鍾佩蓁 Jessica Chung｜旅遊規劃師・日本團體旅遊與參訪</title>
+  <meta name="description" content="跟著旅遊規劃師鍾佩蓁 Jessica Chung 探索日本東北、石垣島與廣島山陰。瀏覽完整行程 DM，聯絡佩蓁規劃團體旅遊、企業與校園參訪。">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="icon" href="./assets/plane.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./trips.js" defer></script>
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="plane" viewBox="0 0 48 44">
+      <path d="M3 17 45 3 32 39l-12-12-7 7 .3-12Z" fill="#e2f3ed"/>
+      <path d="M13 34 19 26 45 3 13 22Z" fill="currentColor"/>
+      <path d="m13 22 32-19-26 23-6 8m6-8 13 13"/>
+    </symbol>
+    <symbol id="chat" viewBox="0 0 24 24">
+      <path d="M21.8 11.5c0 5.4-4.7 9.1-9.8 9.1q-2.5 0-4.7-1L2.4 21l1.4-4.6a8.7 8.7 0 0 1-1.6-4.9C2.2 6.5 6.6 2.4 12 2.4s9.8 4.1 9.8 9.1Z"/>
+      <path d="M7.6 11.6h.1m4.3 0h.1m4.3 0h.1" stroke-width="2.5"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-5"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h1m3 0h1"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M7 3H4q-2 0-1.6 3A19 19 0 0 0 18 21.6q3 .4 3-1.6v-3q0-1.4-1.5-1.8L16 14.1q-1-.2-1.8.6L13 16a17.2 17.2 0 0 1-5-5l1.3-1.2q.8-.8.6-1.8L8.8 4.5Q8.4 3 7 3Z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 4V3H3v12h1"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  </svg>
+  <a class="skip" href="#trips">跳至精選行程</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Jessica Chung 旅遊規劃師首頁">
+        <svg class="brand-plane" aria-hidden="true" viewBox="0 0 69 52">
+          <path d="M1 42q21 6 23-5c2-10-16-1-7 7 4 4 19 3 23-8" stroke-dasharray="3 4" stroke-width="1.6"/>
+          <use href="#plane" x="22" y="1" width="46" height="43"/>
+        </svg>
+        <span>Jessica Chung</span>
+        <small>旅遊規劃師</small>
+      </a>
+      <nav id="navigation" aria-label="主選單">
+        <a href="#home" aria-current="location">首頁</a>
+        <a href="#trips">精選行程</a>
+        <a href="#about">關於我</a>
+      </nav>
+      <a class="pill contact-button" href="#contact"><svg aria-hidden="true"><use href="#chat"/></svg>聯絡我</a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" aria-label="開啟選單"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="headline">
+      <img class="panorama" src="./assets/coast.webp" alt="" fetchpriority="high" width="2172" height="724">
+      <div class="wrap hero-inner">
+        <div class="greeting">
+          <svg viewBox="0 0 54 48" aria-hidden="true">
+            <path d="M12 32c0-19 29-21 29 0" fill="#ffcc59" stroke="none"/>
+            <path d="m3 32 46-1M12 38l29-1m-22 7 13-1M4 19l4 3m4-12 4 5M26 4v7m13-3-3 6m13 3-5 4"/>
+          </svg>
+          Travel with Jessica
+        </div>
+        <h1 id="headline">跟著佩蓁，<br>一起去<span>旅行<svg aria-hidden="true" viewBox="0 0 180 18" preserveAspectRatio="none"><path d="M1 13Q35-1 126 3l53 5-13 1 9 3Q85 5 6 17l6-3Z"/></svg></span>。</h1>
+        <p>日本團體旅遊<span>・</span>企業參訪<span>・</span>客製行程規劃</p>
+        <a class="pill explore" href="#trips">探索精選行程 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap trips" id="trips" aria-labelledby="trips-title">
+      <div class="section-top">
+        <div class="section-title">
+          <h2 id="trips-title">精選行程</h2><span lang="en">Selected Trips</span>
+          <svg class="trail" viewBox="0 0 133 50" aria-hidden="true"><path d="M2 33c25 9 66 4 62-16-3-16-31 0-13 16 11 10 35 9 50-8" stroke-dasharray="4 5" stroke-width="1.6"/><use href="#plane" x="97" y="0" width="35" height="34"/></svg>
+        </div>
+        <div class="filters" role="group" aria-label="篩選行程類型"></div>
+      </div>
+      <div class="cards" aria-live="polite"></div>
+      <noscript><p>請點選行程查看 DM。</p><a href="./dm/tohoku.jpg">日本東北精選 4 日</a> ／ <a href="./dm/ishigaki.jpg">石垣島悠遊 4 日</a> ／ <a href="./dm/hiroshima.jpg">春戀廣島山陰參訪 5 日</a></noscript>
+      <p class="fine">以上為行程規劃作品。團期與報價僅供參考，最新安排請<a href="#contact">聯絡佩蓁</a>確認。</p>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap intro">
+        <img src="./assets/journal.webp" loading="lazy" width="920" height="690" alt="">
+        <div>
+          <div class="section-title"><h2 id="about-title">關於我</h2><span lang="en">About me</span></div>
+          <h3>鍾佩蓁 <span>Jessica Chung</span></h3>
+          <p class="role">業務助理｜旅遊規劃師</p>
+          <p>同樣是四天的假期，有人想沿著會津鐵道走訪老街，有人想留一整天，在石垣島上隨興看海。規劃前，我喜歡先聽聽大家最想去哪裡，又希望怎麼度過這幾天。</p>
+          <p>從團體旅遊到校園與企業參訪，我會依照同行人數、預算和步調安排交通、食宿與景點，整理成一頁行程，讓大家一起討論。</p>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <div class="section-title"><h2 id="contact-title">聯絡我</h2><span lang="en">Get in touch</span></div>
+          <p>想去哪裡旅行？告訴我出發日期、人數與預算，<br>一起聊聊你的下一趟旅程。</p>
+          <a class="save" href="./assets/contact.jpg" download="鍾佩蓁-Jessica-Chung.jpg"><svg aria-hidden="true"><use href="#icon-download"/></svg>下載我的名片</a>
+        </div>
+        <address>
+          <a href="tel:+886988325979"><svg aria-hidden="true"><use href="#phone"/></svg><span>手機</span>0988-325-979<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <button type="button" id="line"><svg aria-hidden="true"><use href="#chat"/></svg><span>LINE ID</span><b>jessicapeipei</b><small>複製</small><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          <a href="mailto:980932@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg><span>Email</span>980932@gmail.com<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </address>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© Jessica Chung 鍾佩蓁<a href="#home">回到頂端<svg aria-hidden="true"><use href="#arrow"/></svg></a></div></footer>
+  <dialog id="viewer" aria-labelledby="dm-title">
+    <div class="viewer-top">
+      <div><h2 id="dm-title"></h2><p>團期與報價僅供參考，請洽詢最新安排。</p></div>
+      <button type="button" class="icon" aria-label="關閉行程" id="dismiss" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="sheet" tabindex="0" role="region" aria-label="完整行程 DM，可捲動瀏覽">
+      <img id="poster" alt="" draggable="false">
+    </div>
+    <div class="tools">
+      <div class="zoom">
+        <button id="minus" aria-label="縮小" type="button">−</button>
+        <button id="scale" aria-label="重設為符合寬度" type="button">100%</button>
+        <button id="plus" aria-label="放大" type="button">＋</button>
+      </div>
+      <a class="save" id="download" download><svg aria-hidden="true"><use href="#icon-download"/></svg>下載 DM</a>
+      <a class="pill" id="inquire" href="#contact">詢問行程</a>
+    </div>
+  </dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>
+
